@@ -1,14 +1,15 @@
-PATH OF EXILE 2 TÜRKÇE YAMA
+PATH OF EXILE 2 TÜRKÇE YERELLEŞTİRME
 Sürüm {SURUM}
 
-Oyunun Türkçesinde eksik kalanları tamamlar:
-- Türkçe harfleri (ğ, ı, İ, ş …) eksik ya da bozuk çizen yazı tiplerini onarır.
-- Oyunun İngilizce bıraktığı metinleri Türkçeye çevirir.
-- Yüzdeleri Türkçe yazılışıyla gösterir (+%6, -%6).
+Oyunun Türkçesini baştan ele alan bir yerelleştirme çalışması:
+- Oyunun İngilizce bıraktığı yaklaşık 60 bin metin Türkçeye çevrildi.
+- Oyunun kendi Türkçesinde yaklaşık 22 bin metin düzeltildi ya da yeniden yazıldı: anlam ve
+  mantık hataları, tutarsız terimler, ne yaptığı anlaşılmayan açıklamalar.
+- Türkçe harfleri (ğ, ı, İ, ş …) eksik ya da bozuk çizen yazı tipleri onarıldı.
+- İsteğe bağlı olarak sayılar size yarayıp yaramadığına göre renklenir.
 
-Yama ücretsizdir, hiçbir menfaat gütmüyorum. Path of Exile Türkiye'de daha çok kişiye ulaşsın,
-Türkçe oynayanlar daha iyi bir deneyim yaşasın diye hazırladım. Desteklemek isterseniz Kick'teki
-yayınlarıma gelebilir ya da kanalıma abone olabilirsiniz (adresler en altta).
+Bu çalışma ücretsiz olarak herkesin kullanımına açık. Destek olmak isteyenler Kick kanalıma
+abone olabilir (adresler en altta).
 
 
 KURMA
@@ -23,8 +24,7 @@ KURMA
 
 Windows "Bilgisayarınızı korudu" ya da "Bilinmeyen yayımcı" uyarısı gösterebilir:
 "Ek bilgi" → "Yine de çalıştır" ile açılır. Uyarının nedeni zararlı bir şey bulunması değil, programın
-dijital olarak imzalı olmaması. İmza sertifikası her yıl yenilenen, ücretli bir belge; bu projeleri
-tamamen kendi cebimden karşıladığım için o ücreti ödemiyorum.
+dijital olarak imzalı olmaması: imza sertifikası her yıl yenilenen, ücretli bir belge.
 
 
 SEÇENEKLER

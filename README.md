@@ -1,6 +1,6 @@
-# Path of Exile 2 – Türkçe Yama
+# Path of Exile 2 – Türkçe Yerelleştirme
 
-Path of Exile 2'nin resmî Türkçesinde eksik kalanları tamamlayan hayran yaması: İngilizce kalmış metinleri çevirir, açıklama satırlarını okunur bir Türkçeyle yeniden yazar, Türkçe harfleri bozuk çizen yazı tiplerini onarır. Tek pencereden kurulur, aynı pencereden geri alınır.
+Path of Exile 2'nin Türkçesini baştan ele alan kapsamlı bir yerelleştirme çalışması. İngilizce kalmış metinleri çevirmekle kalmıyor; oyunun kendi Türkçesindeki anlam ve mantık hatalarını gideriyor, yetenek ve eşya açıklamalarını ilk okuyuşta anlaşılacak bir dille yeniden yazıyor, yazı tiplerini onarıyor, sayıları anlamına göre renklendiriyor. Tek pencereden kurulur, aynı pencereden geri alınır.
 
 <p align="center">
   <img src="gorseller/pencere.png" width="620" alt="Türkçe Yama penceresi">
@@ -22,13 +22,31 @@ Tüm sürümler: [Releases](https://github.com/vechiron/PathOfExile2-TR/releases
 
 > **Hesap riski – kurmadan önce okuyun.** Bu yama oyunun dosyalarını değiştirir. Grinding Gear Games yetkilileri oyun dosyalarını değiştirmenin kurallara aykırı olduğunu ve hesabın kapatılabileceğini söylemiştir. Yalnızca görünüşü değiştiren (yazı tipi, çeviri) bir yama yüzünden kapatılmış bir hesap bilmiyorum, ama güvence de veremem. Kullanma kararı ve sorumluluğu sizindir.
 
-## Bu yama neden var?
+## Neler yapıldı?
 
-Path of Exile'ın Türkiye'de daha çok kişiye ulaşabilmesi için böyle bir çalışmaya ihtiyaç vardı; bu yama o ihtiyacı gidermeye çalışıyor. Tek amacı Türkçe oynayanlara daha iyi bir oyun deneyimi sunmak. Hiçbir menfaat gütmüyorum: yama ücretsiz, reklamsız ve herkese açık. Ücretli ya da ayrıcalıklı bir sürümü yok.
+- **Yaklaşık 60 bin metin İngilizceden çevrildi:** görevler, konuşmalar, eşyalar, yetenekler, arayüz ve mağaza.
+- **Oyunun kendi Türkçesinde yaklaşık 22 bin metin düzeltildi ya da yeniden yazıldı.** Yanlış bilgi veren, ne yaptığı anlaşılmayan ya da aynı kavrama yerine göre başka ad veren satırlar elden geçti.
+- **Anlam, oyunun işleyişine göre kuruldu.** 900'e yakın oyun kavramı, oyundaki açıklama penceresiyle karşılaştırılarak denetlendi. Satırların neyi, kime, hangi şartla yaptığını açıkça söylemesi gözetildi.
+- **Terimler birleştirildi.** Bir yeteneğin, pasifin ya da etkinin farklı yerlerde farklı adla geçmemesi için adlar eşitlendi; altı çizili sözler açtıkları pencerenin adına uyduruldu.
+- **Yazı tipleri onarıldı.** ğ, ı, İ, ş gibi harflerin eksik ya da bozuk çizimleri düzeltildi, menü yazısında harf aralıkları yeniden ayarlandı.
+- **Sayılar anlamına göre renklendirildi (isteğe bağlı).** Renk "artar" ya da "azalır" sözüne değil, sonuca göre seçilir. Mana bedelinizin azalması yeşil, canavarın hasarının artması kırmızıdır.
+- **İki ayrı dil düzeni hazırlandı.** İsteyen her şeyi Türkçe oynar; isteyen eşya, yetenek ve pasif adlarını, cümlelerin içinde geçenler dahil, İngilizce bırakır.
+- **Güncellemelere uyum düşünüldü.** Oyun güncellenince çeviri, yeni dosyalara sizin bilgisayarınızda yeniden uygulanır.
 
-Desteklemek isterseniz [Kick'teki yayınlarıma](https://kick.com/vechiron) gelebilir ya da kanalıma abone olabilirsiniz. Yamayı kullanmak için ikisi de gerekmez.
+### Birkaç örnek
 
-Öteki Türkçe yamalarımı da zamanla bu pencereye taşımayı hedefliyorum: [GitHub sayfam](https://github.com/vechiron?tab=repositories).
+| oyunun kendi Türkçesi | bu çalışmada | ne değişti |
+|---|---|---|
+| Kilit taşı pasif yeteneklerin **orta yarıçapındaki** kilit taşı olmayan pasif yetenekler ağacına bağlı olmadan dağıtılabilir | Açtığın Kilit Pasiflerin **çok geniş çevresindeki** pasifleri yol çekmeden açabilirsin (Kilit Pasifler hariç) | İngilizcesi "çok geniş" diyor; oyunun Türkçesi yanlış mesafe veriyordu. |
+| Önceki saniye içinde zamanla hasar almaya başladıysan %50 daha az zamanla hasar alırsın | Zamana yayılan bir hasar başlayınca 1 saniye boyunca bu tür hasarı %50 daha az alırsın | Etkinin ne zaman başlayıp ne kadar sürdüğü anlaşılıyor. |
+| … dağıtır | … pasifini kazandırır | Eşya pasifi dağıtmıyor, size veriyor. |
+| %10 hareket hızı artışı | Hareket hızını %10 artırır | Satır, neyi değiştirdiğini açıkça söylüyor. |
+
+## Neden yapıldı?
+
+Path of Exile 2 derin bir oyun; bir yeteneğin ne yaptığını yanlış anlamak bütün karakteri etkileyebiliyor. Türkçe oynayanlar açıklamaları okuyup doğru karar verebilsin, bunun için oyunu İngilizceye almak zorunda kalmasın istedim.
+
+Arkasında ciddi bir emek var ve ücretsiz olarak herkesin kullanımına açık.
 
 ## Gereksinimler
 
@@ -50,7 +68,7 @@ Başka bir program kurmanız gerekmez; gerekenlerin hepsi zip'in içinde.
 
 Programı ilk açışınızda Windows "Bilgisayarınızı korudu" ya da "Bilinmeyen yayımcı" uyarısı gösterebilir. **Ek bilgi > Yine de çalıştır** deyin.
 
-Bu uyarı programda zararlı bir şey bulunduğu için değil, program dijital olarak imzalı olmadığı için çıkar. İmza sertifikası her yıl yenilenen, ücretli bir belge. Bu projeleri tamamen kendi cebimden karşıladığım için o ücreti ödemiyorum. Programın kaynak kodu bu depoda, indirdiğiniz dosyayı da [Güvenlik](#güvenlik) bölümündeki kodla doğrulayabilirsiniz.
+Bu uyarı programda zararlı bir şey bulunduğu için değil, program dijital olarak imzalı olmadığı için çıkar. İmza sertifikası her yıl yenilenen, ücretli bir belge. Ücretsiz dağıtılan bu çalışma için böyle bir belge alınmadı. Programın kaynak kodu bu depoda, indirdiğiniz dosyayı da [Güvenlik](#güvenlik) bölümündeki kodla doğrulayabilirsiniz.
 
 ### Seçenekler
 
@@ -81,11 +99,15 @@ Pencereyi açın, "Oyun güncellendi" yazıyorsa **Kur**'a basın. Çeviri, oyun
 
 | dosya | SHA-256 |
 |---|---|
-| `PoE2-Turkce-Yama.zip` (program sürümü 2026.12.24) | `fd3ec7c46359750c23717fee1ac25b2e2fc0a156a2d6591c2591ef9e7bbbef41` |
+| `PoE2-Turkce-Yama.zip` (program sürümü 2026.12.24) | `1afe095be6ecf2c757ef148f3c46dfc75fd26034385240bd285d151f20a7c999` |
 
 ## Sorun bildirme
 
 Yanlış, tuhaf ya da İngilizce kalmış bir metin görürseniz [Discord sunucumdan](https://discord.gg/pGhysmFGEE), mümkünse ekran görüntüsüyle bildirin. Kurulum sorununda pencerenin günlüğüne sağ tıklayıp **Günlüğü kopyala** deyin ve metni ekleyin. Bu depo yorumlara ve bildirimlere kapalı.
+
+## Destek
+
+Bu çalışmayı beğenip destek olmak isteyenler [Kick kanalıma](https://kick.com/vechiron) abone olabilir. Yaptığım öteki Türkçe yamalar [GitHub sayfamda](https://github.com/vechiron?tab=repositories).
 
 Çeviri yapay zekâ desteğiyle (Claude) yapıldı.
 

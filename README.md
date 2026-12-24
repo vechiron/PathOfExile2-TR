@@ -1,6 +1,6 @@
 # Path of Exile 2 – Türkçe Yerelleştirme
 
-Path of Exile 2'nin Türkçesini baştan ele alan kapsamlı bir yerelleştirme çalışması. İngilizce kalmış metinleri çevirmekle kalmıyor; oyunun kendi Türkçesindeki anlam ve mantık hatalarını gideriyor, yetenek ve eşya açıklamalarını ilk okuyuşta anlaşılacak bir dille yeniden yazıyor, yazı tiplerini onarıyor, sayıları anlamına göre renklendiriyor. Tek pencereden kurulur, aynı pencereden geri alınır.
+Path of Exile 2'nin Türkçesini baştan ele alan kapsamlı bir yerelleştirme çalışması. İngilizce kalmış metinleri çevirmekle kalmıyor; oyunun kendi Türkçesindeki anlam ve mantık hatalarını gideriyor, yetenek ve eşya açıklamalarını ilk okuyuşta anlaşılacak bir dille yeniden yazıyor, yazı tiplerini onarıyor, sayıları anlamına göre renklendiriyor. Tek pencereden kurulur, aynı pencereden kaldırılır.
 
 <p align="center">
   <img src="gorseller/pencere.png" width="620" alt="Türkçe Yama penceresi">
@@ -71,9 +71,9 @@ Arkasında ciddi bir emek var ve ücretsiz olarak herkesin kullanımına açık.
 
 ## Gereksinimler
 
-- Path of Exile 2, **Steam** sürümü, Windows 10 ya da 11 (64 bit). Yalnızca Windows 10'da denendi.
+- Path of Exile 2, **Steam** ya da **Epic Games** sürümü, Windows 10 ya da 11 (64 bit). Ben Steam sürümünde ve Windows 10'da denedim; Epic Games sürümünde de çalıştığını bir oyuncu bildirdi.
 - Kurulum sırasında yaklaşık 5 GB boş bellek (RAM). Az belleğiniz varsa kurarken tarayıcı gibi ağır programları kapatın.
-- Oyunun kendi istemcisi (`Content.ggpk`) ve Epic sürümü desteklenmiyor.
+- Oyunun kendi istemcisi (`Content.ggpk`) desteklenmiyor.
 - Oyunun dil ayarı **Türkçe** olmalı: yama oyunun Türkçe dosyalarını değiştirir.
 
 Başka bir program kurmanız gerekmez; gerekenlerin hepsi zip'in içinde.
@@ -82,7 +82,7 @@ Başka bir program kurmanız gerekmez; gerekenlerin hepsi zip'in içinde.
 
 1. Oyunu kapatın.
 2. [PoE2-Turkce-Yama.zip](https://github.com/vechiron/PathOfExile2-TR/releases/latest/download/PoE2-Turkce-Yama.zip) dosyasını indirip bir klasöre **çıkarın**. Zip'in içinden çalıştırmayın.
-3. `TurkceYama.exe`'yi açın. Oyunun klasörünü Steam'den kendisi bulur; bulamazsa **Göz At** ile gösterin (içinde `Bundles2` klasörü olan).
+3. `TurkceYama.exe`'yi açın. Oyunun klasörünü Steam'den ya da Epic Games'ten kendisi bulur; bulamazsa **Göz At** ile gösterin (içinde `Bundles2` klasörü olan).
 4. İsterseniz seçenekleri işaretleyin, **Kur**'a basın. Birkaç dakika sürer; bu sırada oyunu açmayın.
 
 ### Windows neden "güvenli değil" diyor?
@@ -102,7 +102,7 @@ Seçimi değiştirmek için kutuyu işaretleyip yeniden **Kur**'a basmanız yete
 
 ### Kaldırma
 
-Oyunu kapatın, pencerede **Geri Al**'a basın: oyun özgün hâline döner. Pencere açılmıyorsa Steam'de oyuna sağ tıklayın > **Özellikler > Yüklü Dosyalar > Oyun dosyalarının bütünlüğünü doğrula**.
+Oyunu kapatın, pencerede **Kaldır**'a basın: oyun özgün hâline döner. Pencere açılmıyorsa Steam'de oyuna sağ tıklayın > **Özellikler > Yüklü Dosyalar > Oyun dosyalarının bütünlüğünü doğrula**. Epic Games'te Kütüphane'de oyunun yanındaki üç noktaya basın > **Yönet > Doğrula**.
 
 ### Oyun güncellenince
 
@@ -122,7 +122,7 @@ Yere düşen eşyalar arasında değerli olanı kolayca görmek için ücretsiz 
 
 - Programın kodunda internete bağlanan hiçbir şey yoktur; yönetici izni istemez. Alttaki Kick, YouTube ve Discord düğmeleri yalnızca siz tıklarsanız sayfayı tarayıcınızda açar.
 - Oyunun oynanışına, sunucuyla konuşmasına, programına (`.exe`) ya da hesabınıza dokunmaz: yalnızca metin, yazı tipi ve yazı ayarı değişir.
-- Kurmadan önce oyunun özgün dizin dosyasının kopyasını alır (`%LOCALAPPDATA%\PoE2TurkceYama`, yaklaşık 140 MB), Geri Al bununla çalışır.
+- Kurmadan önce oyunun özgün dizin dosyasının kopyasını alır (`%LOCALAPPDATA%\PoE2TurkceYama`, yaklaşık 140 MB), Kaldır düğmesi bununla çalışır.
 - Oyun açıkken hiçbir şey yazmaz.
 - İmzasız olduğu ve içinde Node.js ile .NET taşıdığı için bazı antivirüsler de uyarı verebilir.
 
@@ -130,7 +130,7 @@ Yere düşen eşyalar arasında değerli olanı kolayca görmek için ücretsiz 
 
 | dosya | SHA-256 |
 |---|---|
-| `PoE2-Turkce-Yama.zip` (program sürümü 2026.12.24) | `1afe095be6ecf2c757ef148f3c46dfc75fd26034385240bd285d151f20a7c999` |
+| `PoE2-Turkce-Yama.zip` (program sürümü 2026.12.25) | `56ece341c669556b1721b5f8ade46b2de170bd295545969f50852ea9628795a2` |
 
 ## Sorun bildirme
 

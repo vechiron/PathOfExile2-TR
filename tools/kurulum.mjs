@@ -152,10 +152,10 @@ const ACIKLAMA = {
   ozgun: "Oyun özgün hâlinde. Kurmak için Kur'a basın.",
   elle: "Kur'a basın: eskisi kaldırılır, yeni yama kurulur.",
   guncellendi: "Güncelleme yamayı kaldırdı. Yeniden kurmak için Kur'a basın.",
-  bilinmeyen: "Steam'de oyunun dosya bütünlüğünü doğrulayın, sonra Yenile'ye basın.",
-  hazirliksiz: "Bu oyuna başka bir araçla yama kurulmuş. Steam'de dosya bütünlüğünü doğrulayıp Yenile'ye basın.",
+  bilinmeyen: "Steam'de ya da Epic Games'te oyunun dosyalarını doğrulayın, sonra Yenile'ye basın.",
+  hazirliksiz: "Bu oyuna başka bir araçla yama kurulmuş. Steam'de ya da Epic Games'te oyunun dosyalarını doğrulayıp Yenile'ye basın.",
   yol: "Seçilen klasörde Path of Exile 2 bulunamadı. Göz At ile oyunun kurulu olduğu klasörü seçin.",
-  ggpk: "Bu kurulum türü (oyunun kendi istemcisi, Content.ggpk) henüz desteklenmiyor. Steam sürümü destekleniyor.",
+  ggpk: "Bu kurulum türü (oyunun kendi istemcisi, Content.ggpk) henüz desteklenmiyor. Steam ve Epic Games sürümleri destekleniyor.",
 };
 const SURE = { derin: 15, taban: 4.5, ayar: 0.5, uyum: 78, zip: 1.5, koy: 0.5, yaz: 9, denetim: 47 };
 const KURULAMAZ = ["yol", "ggpk", "hazirliksiz", "bilinmeyen"];
@@ -182,7 +182,7 @@ export function durum({ derin = true } = {}) {
     fark = dizinFarki(a, b);
     d = durumSec({ shaSimdi, kayit, fark, ozelPaketVar: b.paketler.some((p) => p.startsWith("LibGGPK3/")) });
   }
-  const sonuc = { durum: d, aciklama: ACIKLAMA[d] || "Oyun dosyaları değişmiş. Kur ya da Geri Al ile düzelir.", oyunAcik: acik, sha: shaSimdi, fark };
+  const sonuc = { durum: d, aciklama: ACIKLAMA[d] || "Oyun dosyaları değişmiş. Yeniden kurunca ya da kaldırınca düzelir.", oyunAcik: acik, sha: shaSimdi, fark };
   if (d === "kurulu") Object.assign(sonuc, { yama: kayit.kurulu.yama, yamaAdi: YAMALAR[kayit.kurulu.yama]?.ad, gruplar: kayit.kurulu.gruplar, atlanan: kayit.kurulu.atlanan, tarih: kayit.kurulu.tarih });
   sonuc.artikKlasor = d !== "kurulu" && d !== "elle" && fs.existsSync(OZEL);
   return sonuc;
@@ -473,7 +473,7 @@ if (anaProgram) {
         console.log(`durum: ${r.durum} — ${r.aciklama}`);
         if (r.yamaAdi) console.log(`yama: ${r.yamaAdi} · gruplar: ${r.gruplar.join(" + ")}${r.atlanan?.length ? ` · kurulmayan: ${r.atlanan.map((a) => a.grup).join(", ")}` : ""} · ${r.tarih}`);
         if (r.fark) console.log(`kayıt farkı (özgüne göre): ${JSON.stringify(r.fark)}`);
-        if (r.artikKlasor) console.log("not: Bundles2/LibGGPK3 klasörü artık (dizin onu kullanmıyor); Kur ya da Geri al siler");
+        if (r.artikKlasor) console.log("not: Bundles2/LibGGPK3 klasörü artık (dizin onu kullanmıyor); Kur ya da Kaldır siler");
         console.log(`oyun: ${r.oyunAcik?.length ? "AÇIK (" + r.oyunAcik.join(", ") + ")" : "kapalı"}`);
       }
     } else if (komut === "kur") r = kur(yama);

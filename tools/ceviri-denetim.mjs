@@ -58,7 +58,11 @@ export function ciftDenetle(en, tr, { elden = false, csd = false } = {}) {
   return { hata, uyari };
 }
 
-export const DENETIM_EN = { "oyun-ozellik:6481": "The five damage types fall into three groups: [Physical], [ElementalDamage|Elemental] and [Chaos]." };
+export const DENETIM_EN = { "oyun-ozellik:6481": "The five damage types fall into three groups: [Physical], [ElementalDamage|Elemental] and [Chaos].",
+  "oyun-arayuz:3155": "<if:possessive>{Spired Greathelm}<else>{Spired Greathelm}",
+  "oyun-arayuz:3921": "<if:possessive>{Runeforged Spired Greathelm}<else>{Runeforged Spired Greathelm}",
+  "oyun-arayuz:5896": "<if:possessive>{Runemastered Spired Greathelm}<else>{Runemastered Spired Greathelm}",
+};
 
 export function denetle(parca, satirlar, { elden = false } = {}) {
   const sonuc = { hata: [], uyari: [], isaretli: 0, birim: parca.birimler.length, cevrilen: 0 };

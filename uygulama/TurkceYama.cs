@@ -237,7 +237,7 @@ namespace TurkceYama {
     }
   }
 
-  // Oyunun klasörü: önce kullanıcının seçtiği (kayıtlı), yoksa Steam kütüphanelerinde aranır
+  // Oyunun klasörü: önce kullanıcının seçtiği (kayıtlı), yoksa Steam kütüphanelerinde, sonra Epic'in kayıtlarında aranır
   static class OyunYolu {
     static readonly string AYAR = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "TurkceYama", "oyun-klasoru.txt");
     public static bool OyunMu(string y) { return !string.IsNullOrEmpty(y) && File.Exists(Path.Combine(y, "Bundles2", "_.index.bin")); }
@@ -250,6 +250,23 @@ namespace TurkceYama {
     }
     public static string Kayitli() { try { return File.Exists(AYAR) ? File.ReadAllText(AYAR, Encoding.UTF8).Trim() : null; } catch { return null; } }
     public static void Kaydet(string y) { try { Directory.CreateDirectory(Path.GetDirectoryName(AYAR)); File.WriteAllText(AYAR, y, Encoding.UTF8); } catch { } }
+    // Epic her oyun için bir .item dosyası (JSON) tutar; 25.12.2026'da bir oyuncu yamanın Epic sürümünde çalıştığını bildirdi
+    public static string Epic() { return Epic(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "Epic", "EpicGamesLauncher", "Data", "Manifests")); }
+    public static string Epic(string kayitlar) {
+      try {
+        if (!Directory.Exists(kayitlar)) return null;
+        foreach (var d in Directory.GetFiles(kayitlar, "*.item")) {
+          try {
+            var m = new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(File.ReadAllText(d, Encoding.UTF8));
+            object ad, yer; m.TryGetValue("DisplayName", out ad); m.TryGetValue("InstallLocation", out yer);
+            // Path of Exile 1'in klasör düzeni de aynı: adına bakılır
+            if (!Regex.IsMatch(ad as string ?? "", "Path of Exile 2", RegexOptions.IgnoreCase) || string.IsNullOrEmpty(yer as string)) continue;
+            var y = Path.GetFullPath((string)yer); if (OyunMu(y)) return y;
+          } catch { }
+        }
+      } catch { }
+      return null;
+    }
     public static string Steam() {
       var kokler = new List<string>();
       foreach (var a in new[] { new[] { "HKEY_CURRENT_USER\\Software\\Valve\\Steam", "SteamPath" }, new[] { "HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Valve\\Steam", "InstallPath" } }) {
@@ -307,10 +324,64 @@ namespace TurkceYama {
     }
   }
 
+  // Klasör seçici: Dosya Gezgini görünümlü olağan pencere (IFileOpenDialog, FOS_PICKFOLDERS). .NET Framework'ün
+  // FolderBrowserDialog'u yalnızca klasör ağacı gösteriyor, adres çubuğu ve arama yok; o yalnızca bu açılamazsa kullanılır.
+  static class KlasorSec {
+    [ComImport, Guid("DC1C5A9C-E88A-4DDE-A5A1-60F82A20AEF7")] class DosyaAc { }
+    [ComImport, Guid("43826D1E-E718-42EE-BC55-A1E261C37BFE"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+    interface IShellItem {
+      void BindToHandler(IntPtr a, IntPtr b, IntPtr c, out IntPtr d);
+      void GetParent(out IShellItem a);
+      void GetDisplayName(uint tur, [MarshalAs(UnmanagedType.LPWStr)] out string ad);
+    }
+    // sıra Windows'un tanımındaki sıra: kullanılmayanlar da yerinde durmalı
+    [ComImport, Guid("42F85136-DB7E-439C-85F1-E4075D135FC8"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+    interface IFileDialog {
+      [PreserveSig] int Show(IntPtr sahip);
+      void SetFileTypes(uint n, IntPtr a); void SetFileTypeIndex(uint i); void GetFileTypeIndex(out uint i);
+      void Advise(IntPtr a, out uint b); void Unadvise(uint a);
+      void SetOptions(uint o); void GetOptions(out uint o);
+      void SetDefaultFolder(IShellItem a); void SetFolder(IShellItem a); void GetFolder(out IShellItem a);
+      void GetCurrentSelection(out IShellItem a);
+      void SetFileName([MarshalAs(UnmanagedType.LPWStr)] string a); void GetFileName([MarshalAs(UnmanagedType.LPWStr)] out string a);
+      void SetTitle([MarshalAs(UnmanagedType.LPWStr)] string a);
+      void SetOkButtonLabel([MarshalAs(UnmanagedType.LPWStr)] string a);
+      void SetFileNameLabel([MarshalAs(UnmanagedType.LPWStr)] string a);
+      void GetResult(out IShellItem a);
+    }
+    [DllImport("shell32.dll", CharSet = CharSet.Unicode, PreserveSig = false)]
+    static extern void SHCreateItemFromParsingName(string yol, IntPtr bc, [In] ref Guid iid, out IShellItem oge);
+    const uint KLASOR = 0x20, DOSYA_SISTEMI = 0x40, YOL_VAR = 0x800, DOSYA_YOLU = 0x80058000;
+    const int VAZGECILDI = unchecked((int)0x800704C7);
+
+    public static string Sor(IntPtr sahip, string baslik, string bas) {
+      try {
+        var d = (IFileDialog)new DosyaAc();
+        try {
+          uint o; d.GetOptions(out o); d.SetOptions(o | KLASOR | DOSYA_SISTEMI | YOL_VAR);
+          d.SetTitle(baslik); d.SetOkButtonLabel("Bu klasörü seç");
+          if (!string.IsNullOrEmpty(bas) && Directory.Exists(bas)) {
+            var iid = typeof(IShellItem).GUID; IShellItem b; SHCreateItemFromParsingName(bas, IntPtr.Zero, ref iid, out b); d.SetFolder(b);
+          }
+          int s = d.Show(sahip);
+          if (s == VAZGECILDI) return null;
+          if (s != 0) Marshal.ThrowExceptionForHR(s);
+          IShellItem r; string yol; d.GetResult(out r); r.GetDisplayName(DOSYA_YOLU, out yol);
+          return yol;
+        } finally { Marshal.FinalReleaseComObject(d); }
+      } catch (Exception) {
+        using (var e = new FolderBrowserDialog { Description = baslik, ShowNewFolderButton = false }) {
+          if (!string.IsNullOrEmpty(bas)) e.SelectedPath = bas;
+          return e.ShowDialog() == DialogResult.OK ? e.SelectedPath : null;
+        }
+      }
+    }
+  }
+
   public class Pencere : Form {
     // yerleşim: solda resim şeridi, sağda başlık · durum · seçenek · günlük, altta imza, kanallar ve düğmeler
     const int GEN = 860, YUK = 672, AFIS = 340, SERIT = 60, SOL = AFIS + 32, ICG = GEN - SOL - 32;
-    const string IMZA = "Hazırlayan";
+    const string IMZA = "Hazırlayan:";
     const float LOGO_X = 9, LOGO_H = 36; // imzanın sağında Vechiron logosu (vechiron.png)
     // durum bölümü olağan mesajlara göre (iki satır açıklama ya da açıklama + ayrıntı/çubuk); uzun mesajda altındakiler
     // kay kadar iner, günlük o kadar kısalır
@@ -320,7 +391,7 @@ namespace TurkceYama {
     public Bitmap Arka;
     readonly Kutu adlarIngilizce = new Kutu("Eşya İsimleri ve Yetenekler İngilizce Kalsın");
     readonly Kutu renkli = new Kutu("Eşya Değerleri Renkli Olsun");
-    readonly Dugme kurDugme = new Dugme("Kur", Dugme.Tur.Birincil), geriDugme = new Dugme("Geri Al", Dugme.Tur.Olagan),
+    readonly Dugme kurDugme = new Dugme("Kur", Dugme.Tur.Birincil), geriDugme = new Dugme("Kaldır", Dugme.Tur.Olagan),
       kapatDugme = new Dugme("Kapat", Dugme.Tur.Olagan), yenileDugme = new Dugme("↻ Yenile", Dugme.Tur.Bag);
     readonly Kanal[] kanallar = {
       new Kanal("Kick", "kick.png", "https://kick.com/vechiron"),
@@ -562,21 +633,19 @@ namespace TurkceYama {
       var k = OyunYolu.Duzelt(OyunYolu.Kayitli());
       if (ZorlaYol != null) { oyunYolu = ZorlaYol; yolKaynagi = ""; }
       else if (OyunYolu.OyunMu(k)) { oyunYolu = k; yolKaynagi = "Seçtiğiniz klasör"; }
-      else { var st = OyunYolu.Steam(); oyunYolu = st ?? ""; yolKaynagi = st != null ? "Steam'de bulundu" : ""; }
+      else { string st = OyunYolu.Steam(), ep = st == null ? OyunYolu.Epic() : null; oyunYolu = st ?? ep ?? ""; yolKaynagi = st != null ? "Steam'de bulundu" : ep != null ? "Epic Games'te bulundu" : ""; }
       YolGoster();
     }
     void YolGoster() { yolKutusu.Yol = oyunYolu; yolKutusu.Invalidate(); Invalidate(Olcek.Fiz(new Rectangle(SOL, 120, ICG, 26))); }
     void GozAt() {
       if (calisiyor) return;
-      using (var d = new FolderBrowserDialog { Description = "Path of Exile 2'nin kurulu olduğu klasörü seçin (içinde Bundles2 klasörü olan).", ShowNewFolderButton = false }) {
-        if (oyunYolu != "") d.SelectedPath = oyunYolu;
-        if (d.ShowDialog(this) != DialogResult.OK) return;
-        oyunYolu = OyunYolu.Duzelt(d.SelectedPath); yolKaynagi = "Seçtiğiniz klasör";
-        if (OyunYolu.OyunMu(oyunYolu)) OyunYolu.Kaydet(oyunYolu);
-        YolGoster();
-        Yaz("Oyun klasörü: " + oyunYolu);
-        Calistir(new[] { "durum" });
-      }
+      string secilen = KlasorSec.Sor(Handle, "Path of Exile 2 klasörünü seçin (içinde Bundles2 klasörü olan)", oyunYolu);
+      if (secilen == null) return;
+      oyunYolu = OyunYolu.Duzelt(secilen); yolKaynagi = "Seçtiğiniz klasör";
+      if (OyunYolu.OyunMu(oyunYolu)) OyunYolu.Kaydet(oyunYolu);
+      YolGoster();
+      Yaz("Oyun klasörü: " + oyunYolu);
+      Calistir(new[] { "durum" });
     }
 
     void Yaz(string s) { gunluk.Ekle(DateTime.Now.ToString("HH:mm:ss") + "  " + s); }
@@ -603,7 +672,7 @@ namespace TurkceYama {
       string komut = arg[0];
       if (oyunYolu == "") {
         sonDurum = null;
-        Durum("Oyun bulunamadı", Renk.Sari, "Göz At ile Path of Exile 2'nin kurulu olduğu klasörü seçin.", "Steam kütüphanelerinde bulunamadı.");
+        Durum("Oyun bulunamadı", Renk.Sari, "Göz At ile Path of Exile 2'nin kurulu olduğu klasörü seçin.", "Steam'de ve Epic Games'te bulunamadı.");
         Durumla(false);
         if (ResimYolu != null) { Resim(ResimYolu); Close(); }
         return;
@@ -691,7 +760,7 @@ namespace TurkceYama {
           else Durum("Yama kurulu", Renk.Yesil, ac, ay);
           break;
         }
-        case "ozgun": Durum("Yama kurulu değil", Renk.Soluk, ac, "Birkaç dakika sürer. İstediğiniz zaman Geri Al ile kaldırabilirsiniz."); break;
+        case "ozgun": Durum("Yama kurulu değil", Renk.Soluk, ac, "Birkaç dakika sürer. İstediğiniz zaman aynı pencereden kaldırabilirsiniz."); break;
         case "elle": Durum("Eski bir yama var", Renk.Sari, ac, ""); break;
         case "guncellendi": Durum("Oyun güncellendi", Renk.Sari, ac, ""); break;
         case "bilinmeyen": Durum("Oyun dosyaları tanınmadı", Renk.Kirmizi, ac, ""); break;
@@ -702,7 +771,7 @@ namespace TurkceYama {
       }
       var acik = r.ContainsKey("oyunAcik") ? r["oyunAcik"] as System.Collections.ArrayList : null;
       if (acik != null && acik.Count > 0)
-        Durum(durumYazi, durumRenk, aciklamaYazi, "Oyun açık. Kur ya da Geri Al için önce oyunu kapatın, sonra Yenile'ye basın." + (ayrintiYazi != "" ? Environment.NewLine + ayrintiYazi : ""));
+        Durum(durumYazi, durumRenk, aciklamaYazi, "Oyun açık. Kurmak ya da kaldırmak için önce oyunu kapatın, sonra Yenile'ye basın." + (ayrintiYazi != "" ? Environment.NewLine + ayrintiYazi : ""));
     }
 
     [STAThread]

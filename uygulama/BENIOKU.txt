@@ -16,7 +16,7 @@ KURMA
 1. Oyunu kapatın.
 2. Zip dosyasını bir klasöre çıkarın. Zip'in içinden çalıştırmayın: pencere yanındaki
    node, tools ve veri klasörlerini kullanır.
-3. TurkceYama.exe'yi açın. Oyun klasörünü Steam'den kendisi bulur; bulamazsa
+3. TurkceYama.exe'yi açın. Oyun klasörünü Steam'den ya da Epic Games'ten kendisi bulur; bulamazsa
    "Göz At" ile Path of Exile 2'nin kurulu olduğu klasörü seçin (içinde Bundles2 klasörü olan).
 4. İsterseniz seçenekleri işaretleyin (aşağıda), sonra "Kur"a basın. Kurulum birkaç dakika sürer;
    bu sırada oyunu açmayın, pencereyi kapatmayın.
@@ -39,20 +39,21 @@ Seçeneği değiştirmek için kutuyu işaretleyip yeniden "Kur"a basmanız yete
 
 
 KALDIRMA
-Oyunu kapatın, TurkceYama.exe'yi açın ve "Geri Al"a basın. Oyun özgün hâline döner.
+Oyunu kapatın, TurkceYama.exe'yi açın ve "Kaldır"a basın. Oyun özgün hâline döner.
 Bundan sonra yama klasörünü silebilirsiniz.
 
-Pencere, geri alabilmek için oyunun özgün dizin dosyasının bir kopyasını şurada tutar
+Pencere, yamayı kaldırabilmek için oyunun özgün dizin dosyasının bir kopyasını şurada tutar
 (yaklaşık 140 MB):  %LOCALAPPDATA%\PoE2TurkceYama
 "Göz At" ile seçtiğiniz oyun klasörü de şurada durur:  %APPDATA%\TurkceYama
-Geri Al'dan sonra bu iki klasörü de silebilirsiniz.
+Yamayı kaldırdıktan sonra bu iki klasörü de silebilirsiniz.
 
 Pencere açılmıyorsa ya da kayıt klasörü silinmişse: Steam'de oyuna sağ tıklayın →
 Özellikler → Yüklü Dosyalar → "Oyun dosyalarının bütünlüğünü doğrula". Steam özgün dosyaları geri getirir.
+Epic Games'te: Kütüphane → oyunun yanındaki üç nokta → Yönet → Doğrula.
 
 
 OYUN GÜNCELLENİNCE
-Steam güncellemesi yamayı kaldırabilir. Pencereyi açınca "Oyun güncellendi" yazar:
+Oyunun güncellemesi yamayı kaldırabilir. Pencereyi açınca "Oyun güncellendi" yazar:
 "Kur"a basın. Çeviri oyunun yeni dosyalarına yeniden uygulanır; yamayı indirmeniz gerekmez.
 Güncellemede oyunun değiştirdiği metinler oyunun kendi hâliyle kalır (çevrilmemiş olabilir).
 Pencere "Yalnızca yazı tipi kuruldu" diyorsa oyun çok değişmiştir: yamanın yeni sürümü gerekir.
@@ -63,9 +64,9 @@ DURUM MESAJLARI
 - Oyun bulunamadı       → "Göz At" ile oyunun klasörünü seçin.
 - Başka bir yama kurulu
   ya da Oyun dosyaları tanınmadı
-                        → Steam'de dosya bütünlüğünü doğrulayın (yukarıda), sonra "Yenile".
+                        → Oyunun dosyalarını doğrulayın (yukarıda), sonra "Yenile".
 - Kurulum türü desteklenmiyor
-                        → Yalnızca Steam sürümü destekleniyor (oyunun kendi istemcisi,
+                        → Steam ve Epic Games sürümleri destekleniyor (oyunun kendi istemcisi,
                           Content.ggpk, henüz desteklenmiyor).
 
 Sorunları Discord sunucumdan bildirebilirsiniz (adres en altta). Bildirirken penceredeki "Günlüğü kopyala" ile kopyalanan metni ekleyin.

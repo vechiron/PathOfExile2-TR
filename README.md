@@ -7,18 +7,22 @@ Path of Exile 2'nin Türkçesini baştan ele alan kapsamlı bir yerelleştirme �
 </p>
 
 <p align="center">
-  Hazırlayan<br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="uygulama/simge/vechiron.png">
-    <img src="gorseller/vechiron-koyu.png" width="240" alt="Vechiron">
-  </picture>
+  <a href="https://github.com/vechiron/PathOfExile2-TR/releases/latest/download/PoE2-Turkce-Yama.zip"><img src="gorseller/dugme-indir.png" width="210" alt="Yamayı indir"></a>
 </p>
 
-<a href="https://kick.com/vechiron"><img src="uygulama/simge/kick.png" width="28" alt="Kick"></a> [Kick](https://kick.com/vechiron) &nbsp; <a href="https://www.youtube.com/@vechiron"><img src="uygulama/simge/youtube.png" width="28" alt="YouTube"></a> [YouTube](https://www.youtube.com/@vechiron) &nbsp; <a href="https://discord.gg/pGhysmFGEE"><img src="uygulama/simge/discord.png" width="28" alt="Discord"></a> [Discord](https://discord.gg/pGhysmFGEE)
+<p align="center">
+  PoE2-Turkce-Yama.zip, 85 MB · <a href="https://github.com/vechiron/PathOfExile2-TR/releases">Tüm sürümler</a>
+</p>
 
-### ⬇ [Yamayı indir (PoE2-Turkce-Yama.zip, 85 MB)](https://github.com/vechiron/PathOfExile2-TR/releases/latest/download/PoE2-Turkce-Yama.zip)
+<p align="center">
+  Hazırlayan: <b>Vechiron</b>
+</p>
 
-Tüm sürümler: [Releases](https://github.com/vechiron/PathOfExile2-TR/releases)
+<p align="center">
+  <a href="https://kick.com/vechiron"><img src="gorseller/dugme-kick.png" width="104" alt="Kick"></a>
+  <a href="https://www.youtube.com/@vechiron"><img src="gorseller/dugme-youtube.png" width="134" alt="YouTube"></a>
+  <a href="https://discord.gg/pGhysmFGEE"><img src="gorseller/dugme-discord.png" width="128" alt="Discord"></a>
+</p>
 
 > **Hesap riski – kurmadan önce okuyun.** Bu yama oyunun dosyalarını değiştirir. Grinding Gear Games yetkilileri oyun dosyalarını değiştirmenin kurallara aykırı olduğunu ve hesabın kapatılabileceğini söylemiştir. Yalnızca görünüşü değiştiren (yazı tipi, çeviri) bir yama yüzünden kapatılmış bir hesap bilmiyorum, ama güvence de veremem. Kullanma kararı ve sorumluluğu sizindir.
 
@@ -91,7 +95,7 @@ Pencereyi açın, "Oyun güncellendi" yazıyorsa **Kur**'a basın. Çeviri, oyun
 
 Yere düşen eşyalar arasında değerli olanı kolayca görmek için ücretsiz bir eşya filtresi kullanabilirsiniz. Bu sayfadaki yamanın parçası değildir, NeverSink adlı yapımcının kendi sayfasından alınır ve Türkçe yamayla birlikte çalışır.
 
-**[Eşya filtresi nasıl kurulur? Resimli anlatım](ESYA-FILTRESI.md)**
+**[Eşya filtresi nasıl kurulur? Adım adım anlatım](ESYA-FILTRESI.md)**
 
 ## Güvenlik
 

@@ -8,10 +8,15 @@ Path of Exile 2'nin Türkçesini baştan ele alan kapsamlı bir yerelleştirme �
 
 <p align="center">
   <a href="https://github.com/vechiron/PathOfExile2-TR/releases/latest/download/PoE2-Turkce-Yama.zip"><img src="gorseller/dugme-indir.png" width="210" alt="Yamayı indir"></a>
+  <a href="ESYA-FILTRESI.md"><img src="gorseller/dugme-filtre.png" width="210" alt="Eşya filtresi nasıl kurulur?"></a>
 </p>
 
 <p align="center">
   PoE2-Turkce-Yama.zip, 85 MB · <a href="https://github.com/vechiron/PathOfExile2-TR/releases">Tüm sürümler</a>
+</p>
+
+<p align="center">
+  Oyuna yeni mi başlıyorsunuz? <a href="https://pathofexile2.com/referral/dMsV2Kbg"><b>Referans bağlantımla kayıt olun</b></a>
 </p>
 
 <p align="center">
@@ -90,6 +95,10 @@ Oyunu kapatın, pencerede **Geri Al**'a basın: oyun özgün hâline döner. Pen
 ### Oyun güncellenince
 
 Pencereyi açın, "Oyun güncellendi" yazıyorsa **Kur**'a basın. Çeviri, oyunun yeni dosyalarına sizin bilgisayarınızda yeniden uygulanır; yamayı yeniden indirmeniz gerekmez. Güncellemede oyunun değiştirdiği metinler, yamanın yeni sürümüne kadar oyunun kendi hâliyle kalır.
+
+## Oyuna yeni başlayanlara
+
+Path of Exile 2'ye yeni başlıyorsanız **[referans bağlantımla](https://pathofexile2.com/referral/dMsV2Kbg)** kayıt olabilirsiniz. Yeni açtığınız bir karakter 10. seviyeye ulaşınca siz kozmetik bir miğfer parçası kazanırsınız, ben de kozmetik bir pelerin. Bağlantıyı kullanmak zorunlu değildir, yama onsuz da çalışır.
 
 ## Eşya filtresi isteyenlere
 

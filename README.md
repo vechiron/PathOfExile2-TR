@@ -87,6 +87,12 @@ Oyunu kapatın, pencerede **Geri Al**'a basın: oyun özgün hâline döner. Pen
 
 Pencereyi açın, "Oyun güncellendi" yazıyorsa **Kur**'a basın. Çeviri, oyunun yeni dosyalarına sizin bilgisayarınızda yeniden uygulanır; yamayı yeniden indirmeniz gerekmez. Güncellemede oyunun değiştirdiği metinler, yamanın yeni sürümüne kadar oyunun kendi hâliyle kalır.
 
+## Eşya filtresi isteyenlere
+
+Yere düşen eşyalar arasında değerli olanı kolayca görmek için ücretsiz bir eşya filtresi kullanabilirsiniz. Bu sayfadaki yamanın parçası değildir, NeverSink adlı yapımcının kendi sayfasından alınır ve Türkçe yamayla birlikte çalışır.
+
+**[Eşya filtresi nasıl kurulur? Resimli anlatım](ESYA-FILTRESI.md)**
+
 ## Güvenlik
 
 - Programın kodunda internete bağlanan hiçbir şey yoktur; yönetici izni istemez. Alttaki Kick, YouTube ve Discord düğmeleri yalnızca siz tıklarsanız sayfayı tarayıcınızda açar.

@@ -1,0 +1,12 @@
+# Sürüm zip'inden gelenler (kaynaktan derlemek için üstüne kopyalanınca)
+/node/
+/lisanslar/
+/veri/LibGGPK3/
+/veri/dotnet/
+/veri/yazma/
+/paket.json
+/BENIOKU.txt
+/TurkceYama.exe
+
+# Oyundan çıkarılan resim ve yazı tipleri (uygulama/sanat.mjs üretir)
+/uygulama/sanat/

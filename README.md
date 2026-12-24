@@ -1,0 +1,142 @@
+# Path of Exile 2 – Türkçe Yama
+
+Path of Exile 2'nin resmî Türkçesinde eksik kalanları tamamlayan hayran yaması: İngilizce kalmış metinleri çevirir, açıklama satırlarını okunur bir Türkçeyle yeniden yazar, Türkçe harfleri bozuk çizen yazı tiplerini onarır. Tek pencereden kurulur, aynı pencereden geri alınır.
+
+<p align="center">
+  <img src="gorseller/pencere.png" width="620" alt="Türkçe Yama penceresi">
+</p>
+
+<p align="center">
+  Hazırlayan<br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="uygulama/simge/vechiron.png">
+    <img src="gorseller/vechiron-koyu.png" width="240" alt="Vechiron">
+  </picture>
+</p>
+
+<a href="https://kick.com/vechiron"><img src="uygulama/simge/kick.png" width="28" alt="Kick"></a> [Kick](https://kick.com/vechiron) &nbsp; <a href="https://www.youtube.com/@vechiron"><img src="uygulama/simge/youtube.png" width="28" alt="YouTube"></a> [YouTube](https://www.youtube.com/@vechiron) &nbsp; <a href="https://discord.gg/pGhysmFGEE"><img src="uygulama/simge/discord.png" width="28" alt="Discord"></a> [Discord](https://discord.gg/pGhysmFGEE)
+
+### ⬇ [Yamayı indir (PoE2-Turkce-Yama.zip, 85 MB)](https://github.com/vechiron/PathOfExile2-TR/releases/latest/download/PoE2-Turkce-Yama.zip)
+
+Tüm sürümler: [Releases](https://github.com/vechiron/PathOfExile2-TR/releases)
+
+> **Hesap riski – kurmadan önce okuyun.** Bu yama oyunun dosyalarını değiştirir. Grinding Gear Games yetkilileri oyun dosyalarını değiştirmenin kurallara aykırı olduğunu ve hesabın kapatılabileceğini söylemiştir. Yalnızca görünüşü değiştiren (yazı tipi, çeviri) bir yama yüzünden kapatılmış bir hesap bilmiyorum, ama güvence de veremem. Kullanma kararı ve sorumluluğu sizindir.
+
+## Bu yama neden var?
+
+Path of Exile'ın Türkiye'de daha çok kişiye ulaşabilmesi için böyle bir çalışmaya ihtiyaç vardı; bu yama o ihtiyacı gidermeye çalışıyor. Tek amacı Türkçe oynayanlara daha iyi bir oyun deneyimi sunmak. Hiçbir menfaat gütmüyorum: yama ücretsiz, reklamsız ve herkese açık. Ücretli ya da ayrıcalıklı bir sürümü yok.
+
+Desteklemek isterseniz [Kick'teki yayınlarıma](https://kick.com/vechiron) gelebilir ya da kanalıma abone olabilirsiniz. Yamayı kullanmak için ikisi de gerekmez.
+
+Öteki Türkçe yamalarımı da zamanla bu pencereye taşımayı hedefliyorum: [GitHub sayfam](https://github.com/vechiron?tab=repositories).
+
+## Gereksinimler
+
+- Path of Exile 2, **Steam** sürümü, Windows 10 ya da 11 (64 bit). Yalnızca Windows 10'da denendi.
+- Kurulum sırasında yaklaşık 5 GB boş bellek (RAM). Az belleğiniz varsa kurarken tarayıcı gibi ağır programları kapatın.
+- Oyunun kendi istemcisi (`Content.ggpk`) ve Epic sürümü desteklenmiyor.
+- Oyunun dil ayarı **Türkçe** olmalı: yama oyunun Türkçe dosyalarını değiştirir.
+
+Başka bir program kurmanız gerekmez; gerekenlerin hepsi zip'in içinde.
+
+## Kurulum
+
+1. Oyunu kapatın.
+2. [PoE2-Turkce-Yama.zip](https://github.com/vechiron/PathOfExile2-TR/releases/latest/download/PoE2-Turkce-Yama.zip) dosyasını indirip bir klasöre **çıkarın**. Zip'in içinden çalıştırmayın.
+3. `TurkceYama.exe`'yi açın. Oyunun klasörünü Steam'den kendisi bulur; bulamazsa **Göz At** ile gösterin (içinde `Bundles2` klasörü olan).
+4. İsterseniz seçenekleri işaretleyin, **Kur**'a basın. Birkaç dakika sürer; bu sırada oyunu açmayın.
+
+### Windows neden "güvenli değil" diyor?
+
+Programı ilk açışınızda Windows "Bilgisayarınızı korudu" ya da "Bilinmeyen yayımcı" uyarısı gösterebilir. **Ek bilgi > Yine de çalıştır** deyin.
+
+Bu uyarı programda zararlı bir şey bulunduğu için değil, program dijital olarak imzalı olmadığı için çıkar. İmza sertifikası her yıl yenilenen, ücretli bir belge. Bu projeleri tamamen kendi cebimden karşıladığım için o ücreti ödemiyorum. Programın kaynak kodu bu depoda, indirdiğiniz dosyayı da [Güvenlik](#güvenlik) bölümündeki kodla doğrulayabilirsiniz.
+
+### Seçenekler
+
+| seçenek | ne yapar |
+|---|---|
+| **Eşya İsimleri ve Yetenekler İngilizce Kalsın** | Eşya, yetenek ve pasif ağaç adları İngilizce kalır, geri kalan her şey Türkçe olur. Wiki, rehber ve ticaret sitesindeki adla aynı adı görmek isteyenler için. |
+| **Eşya Değerleri Renkli Olsun** | Açıklamalarda size yarayan sayılar yeşil, zarar verenler kırmızı, ötekiler sarı görünür. |
+
+Seçimi değiştirmek için kutuyu işaretleyip yeniden **Kur**'a basmanız yeter.
+
+### Kaldırma
+
+Oyunu kapatın, pencerede **Geri Al**'a basın: oyun özgün hâline döner. Pencere açılmıyorsa Steam'de oyuna sağ tıklayın > **Özellikler > Yüklü Dosyalar > Oyun dosyalarının bütünlüğünü doğrula**.
+
+### Oyun güncellenince
+
+Pencereyi açın, "Oyun güncellendi" yazıyorsa **Kur**'a basın. Çeviri, oyunun yeni dosyalarına sizin bilgisayarınızda yeniden uygulanır; yamayı yeniden indirmeniz gerekmez. Güncellemede oyunun değiştirdiği metinler, yamanın yeni sürümüne kadar oyunun kendi hâliyle kalır.
+
+## Güvenlik
+
+- Programın kodunda internete bağlanan hiçbir şey yoktur; yönetici izni istemez. Alttaki Kick, YouTube ve Discord düğmeleri yalnızca siz tıklarsanız sayfayı tarayıcınızda açar.
+- Oyunun oynanışına, sunucuyla konuşmasına, programına (`.exe`) ya da hesabınıza dokunmaz: yalnızca metin, yazı tipi ve yazı ayarı değişir.
+- Kurmadan önce oyunun özgün dizin dosyasının kopyasını alır (`%LOCALAPPDATA%\PoE2TurkceYama`, yaklaşık 140 MB), Geri Al bununla çalışır.
+- Oyun açıkken hiçbir şey yazmaz.
+- İmzasız olduğu ve içinde Node.js ile .NET taşıdığı için bazı antivirüsler de uyarı verebilir.
+
+İndirdiğiniz dosyayı PowerShell'de `Get-FileHash .\PoE2-Turkce-Yama.zip` ile doğrulayabilirsiniz:
+
+| dosya | SHA-256 |
+|---|---|
+| `PoE2-Turkce-Yama.zip` (program sürümü 2026.12.24) | `fd3ec7c46359750c23717fee1ac25b2e2fc0a156a2d6591c2591ef9e7bbbef41` |
+
+## Sorun bildirme
+
+Yanlış, tuhaf ya da İngilizce kalmış bir metin görürseniz [Discord sunucumdan](https://discord.gg/pGhysmFGEE), mümkünse ekran görüntüsüyle bildirin. Kurulum sorununda pencerenin günlüğüne sağ tıklayıp **Günlüğü kopyala** deyin ve metni ekleyin. Bu depo yorumlara ve bildirimlere kapalı.
+
+Çeviri yapay zekâ desteğiyle (Claude) yapıldı.
+
+<details>
+<summary><b>Geliştiriciler ve meraklılar için</b></summary>
+
+### Nasıl çalışır?
+
+- Oyun metinlerini `Bundles2` paketlerindeki tablolarda (`.datc64`, `.datcl64`) ve açıklama dosyalarında (`.csd`) tutar.
+- `veri/fark/` altındaki kayıtlar yalnızca Türkçe çeviriyi ve yerini taşır. Oyunun İngilizce metni ile eski Türkçesinin kendisi değil, 16 haneli karması durur: bir metin yalnızca karması tutuyorsa değiştirilir.
+- Kurulumda oyunun o anki dosyaları okunur, çeviri uygulanır, sonuç [LibGGPK3](https://github.com/aianlinb/LibGGPK3)'ün `PatchBundle3` programıyla yeni bir pakete yazılır. Oyunun kendi paketlerine dokunulmaz, yalnızca dizin dosyası (`_.index.bin`) yenilenir.
+- Yazıldıktan sonra dosyalar oyundan geri okunup karşılaştırılır.
+
+### Depo düzeni
+
+| yer | ne |
+|---|---|
+| `uygulama/TurkceYama.cs` | pencere (C#, WinForms) |
+| `uygulama/simge/` | penceredeki Kick, YouTube ve Discord simgeleri |
+| `uygulama/derle.mjs`, `sanat.mjs` | pencereyi derler; içindeki resimleri sizin oyununuzdan çıkarır |
+| `tools/kurulum.mjs` | işin kendisi: durum, kur, geri al, deneme |
+| `tools/` öteki dosyalar | kurulumun kullandığı modüller (oyun paketini okuma, fark kaydını uygulama, metin biçimleri) |
+| `veri/fark/*.json.gz` | çevirinin dört bileşimi: `tam`, `ad` (adlar İngilizce) ve renkli eşleri; sıkıştırılmış JSON |
+
+Oyundan türeyen dosyalar (onarılmış yazı tipleri, pencerenin resimleri) ve başka projelerin programları (Node.js, .NET, LibGGPK3) bu depoda yoktur, yalnızca indirilen zip'tedir.
+
+### Kaynaktan derleme
+
+1. Sürüm zip'ini bir klasöre çıkarın ve bu depoyu üstüne kopyalayın.
+2. O klasörde, oyununuzun yolunu vererek:
+
+```
+node\node.exe uygulama\derle.mjs --oyun "C:\Program Files (x86)\Steam\steamapps\common\Path of Exile 2"
+```
+
+Windows'un kendi C# derleyicisi (.NET Framework 4) kullanılır. Oyuna dokunmadan denemek için: `node\node.exe tools\kurulum.mjs durum --oyun "<oyun klasörü>"`.
+
+</details>
+
+## İletişim
+
+**Ahmet Gürkan** (Vechiron) · [vechiron@gmail.com](mailto:vechiron@gmail.com)
+
+Grinding Gear Games yetkilileri bu yamayla ilgili her türlü isteğini, kaldırılması dahil, bu adrese yazabilir.
+
+*For Grinding Gear Games: this is a free, non-commercial fan translation. If you would like anything in this project changed or removed, please contact me at the address above.*
+
+## Lisans
+
+- Kod (`uygulama/`, `tools/`): MIT, bkz. `LICENSE`.
+- Türkçe çeviri (`veri/fark/`): CC BY-NC 4.0, bkz. `LICENSE-CEVIRI`.
+- Zip'in içindeki başka projelerin lisansları zip'teki `lisanslar` klasöründe: Node.js, .NET, LibGGPK3 (AGPL-3.0) ve onunla gelen Oodle (`oo2core.dll`), Visual C++ çalışma kitaplığı.
+
+Path of Exile 2, metinleri, yazı tipleri ve görselleri Grinding Gear Games'e aittir. Bu yama resmî değildir ve Grinding Gear Games ile bir bağı yoktur.

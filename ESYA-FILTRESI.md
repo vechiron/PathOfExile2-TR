@@ -8,12 +8,13 @@ Burada anlatılan filtre **NeverSink**'in hazırladığı ücretsiz filtredir. B
 
 ## 1. yol: Hesaptan takip etmek (önerilen)
 
-Filtre yenilendikçe sizde de kendiliğinden yenilenir.
+Filtre yenilendikçe sizde de kendiliğinden yenilenir. Takip, Path of Exile hesabınızda durur.
 
-1. [NeverSink'in filtre sayfasını](https://www.pathofexile.com/account/view-profile/NeverSink-3349/item-filters) açın ve oyunda kullandığınız hesapla giriş yapın.
-2. Path of Exile 2 için olan **2 - SEMI-STRICT** filtresini takip edin (**Follow**).
-3. Oyun açıksa kapatıp yeniden açın; takip ettiğiniz filtre listede çıkar.
-4. [Filtreyi oyunda seçin](#filtreyi-oyunda-seçmek).
+1. [Path of Exile 2'nin filtre listesini](https://pathofexile2.com/tr/item-filter/ladder) açın. Eski oyunun sitesi (pathofexile.com) ayrıdır, karıştırmayın.
+2. Sağ üstteki **Sign In** bağlantısından, **oyunda kullandığınız hesapla** giriş yapın. Başka bir hesapla girerseniz filtre oyunda çıkmaz.
+3. Listeden [**NeverSink-2semistr-PoE2**](https://pathofexile2.com/tr/item-filter/ER174xSj) filtresine tıklayın. 2-SEMI-STRICT filtresinin sitedeki adı budur.
+4. Açılan sayfada **Follow** düğmesine basın. Düğmenin yazısı **Unfollow** olursa filtreyi takip ediyorsunuz demektir. **Follow** düğmesini göremiyor, yalnızca **Copy** görüyorsanız giriş yapmamışsınızdır.
+5. [Filtreyi oyunda seçin](#filtreyi-oyunda-seçmek). Oyunu kapatmanız gerekmez.
 
 ## 2. yol: Dosyayı indirmek
 
@@ -41,8 +42,6 @@ Bu yolda filtre kendiliğinden yenilenmez. Oyun güncellenince dosyayı yeniden 
 1. Oyunda **Esc**'e basın, **Ayarlar**'ı açın.
 2. **Oyun** sekmesine geçin, **Eşya Filtresi** satırındaki listeden filtreyi seçin. Filtre listede yoksa yanındaki yeniden yükleme simgesine (dönen ok) basın.
 3. **Kaydet**'e basın. Sohbette "Eşya filtresi başarıyla yüklendi." yazısını görürseniz filtre çalışıyor demektir.
-
-   <img src="gorseller/filtre-3-ayar.png" width="800" alt="Oyunun ayar penceresinde Ayarlar düğmesi, Oyun sekmesi ve Kaydet düğmesi">
 
 Gizlenen eşyaları da görmek isterseniz **Z** tuşuna basın.
 

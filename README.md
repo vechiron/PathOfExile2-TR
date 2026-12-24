@@ -42,6 +42,18 @@ Path of Exile 2'nin Türkçesini baştan ele alan kapsamlı bir yerelleştirme �
 - **İki ayrı dil düzeni hazırlandı.** İsteyen her şeyi Türkçe oynar; isteyen eşya, yetenek ve pasif adlarını, cümlelerin içinde geçenler dahil, İngilizce bırakır.
 - **Güncellemelere uyum düşünüldü.** Oyun güncellenince çeviri, yeni dosyalara sizin bilgisayarınızda yeniden uygulanır.
 
+### Oyunda nasıl görünüyor?
+
+Aşağıdaki görüntüler oyundan, renkli sayılar seçeneği açıkken alındı.
+
+<p align="center">
+  <img src="gorseller/ornek-esya.png" width="620" alt="Türkçe yamayla bir gövde zırhının özellikleri">
+</p>
+
+<p align="center">
+  <img src="gorseller/ornek-pasif.png" width="500" alt="Türkçe yamayla pasif ağacından bir yetenek">
+</p>
+
 ### Birkaç örnek
 
 | oyunun kendi Türkçesi | bu çalışmada | ne değişti |
@@ -123,6 +135,8 @@ Yere düşen eşyalar arasında değerli olanı kolayca görmek için ücretsiz 
 ## Sorun bildirme
 
 Yanlış, tuhaf ya da İngilizce kalmış bir metin görürseniz [Discord sunucumdan](https://discord.gg/pGhysmFGEE), mümkünse ekran görüntüsüyle bildirin. Kurulum sorununda pencerenin günlüğüne sağ tıklayıp **Günlüğü kopyala** deyin ve metni ekleyin. Bu depo yorumlara ve bildirimlere kapalı.
+
+**Pazar penceresindeki bazı süzgeç başlıkları İngilizce görünür.** Bu yazılar oyunun dosyalarında yok, büyük ihtimalle oyunun sunucusundan geliyor. Bu yüzden yama onları değiştiremiyor, bildirmenize gerek yok.
 
 ## Destek
 

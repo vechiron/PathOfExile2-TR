@@ -170,9 +170,11 @@ Windows'un kendi C# derleyicisi (.NET Framework 4) kullanılır. Oyuna dokunmada
 
 **Ahmet Gürkan** (Vechiron) · [vechiron@gmail.com](mailto:vechiron@gmail.com)
 
-Grinding Gear Games yetkilileri bu yamayla ilgili her türlü isteğini, kaldırılması dahil, bu adrese yazabilir.
+### Grinding Gear Games'e
 
-*For Grinding Gear Games: this is a free, non-commercial fan translation. If you would like anything in this project changed or removed, please contact me at the address above.*
+Bu çalışmanın amacı oyuna yardımcı olmak: Türkçe oynayanlar Path of Exile 2'yi daha iyi anlasın, daha çok kişi oyuna başlasın. Oyunun resmî Türkçesini iyileştirmek için benimle iletişime geçerseniz seve seve yardımcı olurum; bulduğum hataları ve önerdiğim düzeltmeleri paylaşmaya hazırım. Yamayla ilgili her türlü isteğinizi de, kaldırılması dahil, yukarıdaki adrese yazabilirsiniz.
+
+**To Grinding Gear Games:** This is a free, non-commercial fan project, made to help Turkish-speaking players understand and enjoy Path of Exile 2 and to bring more people to the game. If you would like to improve the official Turkish localization, please get in touch: I would be glad to help and to share the errors I found and the fixes I suggest. If you would like anything in this project changed or removed, please write to the address above.
 
 ## Lisans
 
